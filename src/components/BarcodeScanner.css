@@ -1,0 +1,277 @@
+.barcode-scanner {
+  padding: 20px;
+}
+
+.scanner-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.scanner-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.scanner-header h2 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+  font-size: 1.8rem;
+}
+
+.scanner-header p {
+  margin: 0;
+  color: #7f8c8d;
+}
+
+.barcode-form {
+  margin-bottom: 30px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.barcode-input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 2px solid #ecf0f1;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.barcode-input:focus {
+  outline: none;
+  border-color: #2ecc71;
+  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.1);
+}
+
+.btn-scan {
+  padding: 14px 30px;
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-scan:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(52, 152, 219, 0.3);
+}
+
+.message {
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 600;
+  animation: slideDown 0.3s ease;
+}
+
+.message.success {
+  background: #d5f4e6;
+  color: #27ae60;
+  border-left: 4px solid #27ae60;
+}
+
+.message.error {
+  background: #fadbd8;
+  color: #c0392b;
+  border-left: 4px solid #c0392b;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.product-result {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  animation: slideDown 0.3s ease;
+}
+
+.product-info {
+  margin-bottom: 25px;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 20px;
+}
+
+.product-info h3 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+  font-size: 1.3rem;
+}
+
+.barcode-code {
+  margin: 5px 0;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  font-family: monospace;
+}
+
+.category {
+  margin: 5px 0;
+  color: #2ecc71;
+  font-weight: 600;
+}
+
+.basket-recommendation {
+  margin-bottom: 25px;
+}
+
+.basket-display {
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 15px;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.basket-display h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.basket-description {
+  margin: 0 0 15px 0;
+  color: #7f8c8d;
+  font-size: 0.95rem;
+}
+
+.basket-examples {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.basket-examples strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.basket-examples ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #7f8c8d;
+}
+
+.basket-examples li {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.impact {
+  margin: 0;
+  padding: 12px;
+  background: #fef5e7;
+  border-left: 4px solid #f39c12;
+  border-radius: 4px;
+  color: #d68910;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.btn-recycled {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-recycled:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(46, 204, 113, 0.3);
+}
+
+.sample-barcodes {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  margin-top: 30px;
+}
+
+.sample-barcodes h4 {
+  margin: 0 0 15px 0;
+  color: #2c3e50;
+}
+
+.barcode-examples {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.example-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  background: #f8f9fa;
+  border: 2px solid #ecf0f1;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.example-btn:hover {
+  background: #ecf0f1;
+  border-color: #2ecc71;
+  transform: translateX(5px);
+}
+
+.emoji {
+  font-size: 1.2rem;
+}
+
+.name {
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .barcode-scanner {
+    padding: 15px;
+  }
+
+  .input-group {
+    flex-direction: column;
+  }
+
+  .btn-scan {
+    width: 100%;
+  }
+
+  .product-result {
+    padding: 15px;
+  }
+
+  .scanner-header h2 {
+    font-size: 1.4rem;
+  }
+}
